@@ -16,7 +16,9 @@ As of June, 2022, the processor module has been completed and work on the RAM mo
 # Additional Information
 
 The entire build process is chronicled via Youtube. 
+
 [Click this link for the entire Youtube playlist.](https://www.youtube.com/playlist?list=PLnw98JPyObn0v-98gRV9PfzAQONTKxql3)
 
 For any additional behind the scenes information or to contact me directly, please join the Discord chat server using the link below.
+
 [Click here for the Discord chat server.](https://discord.gg/p7UsfHD)
