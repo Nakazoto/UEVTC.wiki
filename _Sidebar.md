@@ -4,7 +4,9 @@
 * MC14500
 * Registers
 * ALU
-* External Control
+* Clocking
+* Output and Skipping
+* Soft Start
 
 **[UE4064 Tube RAM](https://github.com/Nakazoto/UEVTC/wiki/UE4064-Tube-RAM)**
 * RAM D Flip Flop
