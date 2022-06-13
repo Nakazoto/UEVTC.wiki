@@ -21,4 +21,4 @@
 * Baudot I/O
 * RS232 I/O
 
-**File Backups**
+**[File Backups](https://github.com/Nakazoto/UEVTC/wiki/File-Backups)**
