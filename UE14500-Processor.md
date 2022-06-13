@@ -12,6 +12,28 @@ Here is an architecture diagram for the UE14500 processor.
 
 ![](https://github.com/Nakazoto/UEVTC/blob/main/Reference/UE14500_Arch_labels.png)
 
+# Instructions
+The instruction set has been modified from the MC14500 to reflect the new ALU operations as well as some minor changes for future Input and Output control. The processor is a true RISC design, executing one instruction per clock cycle.
+
+| Hex | Binary | OpCode | Operation |
+| -- | ---- | ---- | ----------------------- |
+| 0 | 0000 | NOP0 | No change in registers. RR -> RR, FLG0 ^ |
+| 1 | 0001 | LD | Load Result Register. Data -> RR |
+| 2 | 0010 | ADD | Add RR and Data. Data + RR -> RR |
+| 3 | 0011 | SUB | Subtract RR and Data. Data - RR -> RR |
+| 4 | 0100 | ONE | Force One into RR. 1 -> RR, 0 -> CAR |
+| 5 | 0101 | NAND | NAND Data and RR. Q(RR・Data) -> RR |
+| 6 | 0110 | OR | OR Data and RR. RR or Data -> RR |
+| 7 | 0111 | XOR | XOR Data and RR. If RR != Data, 1 -> RR |
+| 8 | 1000 | STO | Store. RR -> Data, WRT ^ |
+| 9 | 1001 | STOC | Store complement. QRR -> Data, WRT ^ |
+| A | 1010 | IEN | Input Enable Register. Data -> IEN |
+| B | 1011 | OEN | Output Enable Register. Data -> OEN |
+| C | 1100 | IOC | Input Output Control. IOC ^ |
+| D | 1101 | RTN | Return from subroutine. RTN ^, Skip next instruction |
+| E | 1110 | SKZ | Skip if Zero. IF RR = 0, Skip next instruction |
+| F | 1111 | NOPF | No change in registers. RR -> RR, FLGF ^ |
+
 # Processor Logic
 The entire processor was first simulated in Logisim. The Logisim logic gate level version of the processor then became the blueprint for the actual build itself. 
 
