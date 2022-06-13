@@ -1,7 +1,7 @@
 # UE14500 Processor
 The UE14500 is named after the Motorola MC14500 1-bit ICU. The MC14500 was primarily intended for industrial applications and to replace old relay ladder logic state machine systems. However, the architecture was strikingly similar to some other processors of the time period, albeit greatly pared down. As such, I felt it was an excellent candidate for the vacuum tube processor. However, there have been some changes to the architecture, most notably, we have upgraded the Logic Unit to a full-fledged Arithmetic Logic Unit. 
 
-![](https://github.com/Nakazoto/UEVTC/blob/main/Images/FullCropped.jpg)
+![](https://github.com/Nakazoto/UEVTC/blob/main/Images/EarlyFinished.JPG)
 
 # Architecture
 The UE14500 uses a 1-bit data bus and a 4-bit instruction for 16 OpCodes. The basic architecture is centered around the idea of data being stored in an accumulating Result Register (RR). The Arithmetic Logic Unit (ALU) will perform operations using the value stored in RR and the value currently asserted to the Data Bus. It will then store the result of the operation back into RR. 
