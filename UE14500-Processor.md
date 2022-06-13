@@ -17,6 +17,10 @@ The entire processor was first simulated in Logisim. The Logisim logic gate leve
 
 The Logisim file itself is available for download by [clicking this link](https://github.com/Nakazoto/UEVTC/blob/main/Reference/UE14500_Full_Gates_v8_buff.circ).
 
+Below is an image of the above Logisim file.
+
+Right click and "Save As..." or "Open Image in New Tab" for full resolution.
+
 ![](https://github.com/Nakazoto/UEVTC/blob/main/Reference/UE1450_Gates.png)
 
 # PCB Layout
