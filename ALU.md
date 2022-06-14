@@ -1,0 +1,17 @@
+# Arithmetic Logic Unit
+The Motorola MC14500 that the processor is based on uses just a Logic Unit, only capable of doing boolean logic operations. In order to do something like a full add of two operands with a carry, it takes approximately 12 instructions. Doing full arithmetic wasn't exactly something that was necessary for the intended applications of the chip, so a full adder to do arithmetic wasn't included. For the UE14500, we're aiming for a more general computing type application, so having a more fully featured ALU was important.
+
+# Operations
+Since the UE14500 was based heavily on the MC14500, we were still using a 4-bit instruction, which meant we only had a total of 7-instructions available for the ALU. After some heavy redesign work, we came up with the following ALU operations: 
+
+MC14500 on left, new UE14500 ALU on right.
+
+| MC14500 | Operation | _ | UE14500 | Operation |
+| ---- | ----------------------- | ---- | ---- | ----------------------- |
+| 0001 | LD - Load | _ | 0001 | LD - Load |
+| 0010 | LDC - Load Complement | _ | 0010 | ADD - Addition |
+| 0011 | AND - Logical AND | _ | 0011 | SUB - Subtraction |
+| 0100 | ANDC - Logical AND Compliment | _ | 0100 | ONE - Force one into RR |
+| 0101 | OR - Logical OR | _ | 0101 | NAND - Logical NAND |
+| 0110 | ORC - Logical OR Compliment| _ | 0110 | Logical OR |
+| 0111 | XNOR - Logical Exclusive NOR | _ | 0111 | XOR - Logical Exclusive OR |
