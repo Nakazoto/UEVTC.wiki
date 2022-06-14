@@ -21,3 +21,4 @@ Here is the full logic gate design that is being used in the UE14500 currently. 
 
 ![](https://github.com/Nakazoto/UEVTC/blob/main/Reference/NewALU_FullGates.png)
 
+# An Optimized Design
