@@ -15,3 +15,9 @@ MC14500 on left, new UE14500 ALU on right.
 | 0101 | OR - Logical OR | _ | 0101 | NAND - Logical NAND |
 | 0110 | ORC - Logical OR Compliment| _ | 0110 | Logical OR |
 | 0111 | XNOR - Logical Exclusive NOR | _ | 0111 | XOR - Logical Exclusive OR |
+
+# Design
+Here is the full logic gate design that is being used in the UE14500 currently. This was all designed in Logisim and the file is available by [clicking this link](https://github.com/Nakazoto/UEVTC/blob/main/Reference/New_ALU_RR_FullGates.circ). It should be noted that this is not the most optimal design. Much of this was designed around the specific construction restraints inherent to the UE14500, which sometimes means excess gates are used in places that would otherwise not make sense. Also, I'm 100% confident there's a more efficient way to design this (see below). 
+
+![](https://github.com/Nakazoto/UEVTC/blob/main/Reference/NewALU_FullGates.png)
+
