@@ -3,7 +3,7 @@
 **[UE14500 Processor](https://github.com/Nakazoto/UEVTC/wiki/UE14500-Processor)**
 * MC14500
 * Registers
-* ALU
+* [ALU](https://github.com/Nakazoto/UEVTC/wiki/ALU)
 * Clocking
 * Output and Skipping
 * Soft Start
