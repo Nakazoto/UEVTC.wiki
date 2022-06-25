@@ -2,7 +2,7 @@
 
 **[UE14500 Processor](https://github.com/Nakazoto/UEVTC/wiki/UE14500-Processor)**
 * MC14500
-* Logic Gates
+* [Logic Gates](https://github.com/Nakazoto/UEVTC/wiki/Logic-Gates)
 * [Registers](https://github.com/Nakazoto/UEVTC/wiki/Registers)
 * [ALU](https://github.com/Nakazoto/UEVTC/wiki/ALU)
 * Clocking
