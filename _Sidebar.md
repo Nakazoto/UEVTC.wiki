@@ -5,7 +5,7 @@
 * [Logic Gates](https://github.com/Nakazoto/UEVTC/wiki/Logic-Gates)
 * [Registers](https://github.com/Nakazoto/UEVTC/wiki/Registers)
 * [ALU](https://github.com/Nakazoto/UEVTC/wiki/ALU)
-* Clocking
+* [Clocking](https://github.com/Nakazoto/UEVTC/wiki/Clocking)
 * Output and Skipping
 * Soft Start
 
