@@ -10,7 +10,7 @@ CL1 is used for the Instruction Register and must be inverted. Additionally, the
 
 CL2 is used for all remaining registers and functions of the processor. Any function that uses the signal already has an inverter included if necessary, which means this signal did not need to be inverted. However, it had to be delayed a certain amount of time beyond CL1. There were many more complicated methods considered, but just adding a simple RC circuit to the input was the simplest solution. On the actual computer, the capacitor can be hot swapped and the resistor is a linear potentiometer, allowing for supreme adjustment in just how the long the delay can be.
 
-https://github.com/Nakazoto/UEVTC/blob/main/Reference/Clock/Clock%20-%20Schematic.png
+![](https://github.com/Nakazoto/UEVTC/blob/main/Reference/Clock/Clock%20-%20Schematic.png)
 
 # Clock Waveform
 Here is a shot of the waveform from the actual circuit. The second waveform is offset further down to help it be easier to see. The waveforms are nice, crisp square waves and the amount of delay is clearly visible here. In practice, the delay was very, very adjustable, which should allow the system to be fine tuned to the best clock speed.
