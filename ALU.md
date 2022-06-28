@@ -13,7 +13,7 @@ MC14500 on left, new UE14500 ALU on right.
 | 0011 | AND - Logical AND | _ | 0011 | SUB - Subtraction |
 | 0100 | ANDC - Logical AND Compliment | _ | 0100 | ONE - Force one into RR |
 | 0101 | OR - Logical OR | _ | 0101 | NAND - Logical NAND |
-| 0110 | ORC - Logical OR Compliment| _ | 0110 | Logical OR |
+| 0110 | ORC - Logical OR Compliment| _ | 0110 | OR - Logical OR |
 | 0111 | XNOR - Logical Exclusive NOR | _ | 0111 | XOR - Logical Exclusive OR |
 
 # Design
