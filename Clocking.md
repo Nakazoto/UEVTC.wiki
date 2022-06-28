@@ -16,3 +16,7 @@ CL2 is used for all remaining registers and functions of the processor. Any func
 Here is a shot of the waveform from the actual circuit. The second waveform is offset further down to help it be easier to see. The waveforms are nice, crisp square waves and the amount of delay is clearly visible here. In practice, the delay was very, very adjustable, which should allow the system to be fine tuned to the best clock speed.
 
 ![](https://github.com/Nakazoto/UEVTC/blob/main/Reference/Clock/Waveform.jpg)
+
+And here is the clock, on the board during initial testing.
+
+![](https://github.com/Nakazoto/UEVTC/blob/main/Reference/Clock/OnBoard.jpg)
