@@ -11,9 +11,9 @@ This emulator was built by the very talented Ren14500. Once the UE14500 CPU was 
 
 1. Install MSYS2 first (https://www.msys2.org) - follow steps 1 through 7 on that page.
 2. Open MSYS2 and install curses using this command: `pacman -S mingw-w64-x86_64-pdcurses`
-3. Change to the directory where UE14500.C is saved, for example: `cd /c/Users/usagi/Downloads`
-4. Compile the source code using this command: `gcc -o ue14500 ue14500.c -lpdcurses`
-5. Run the emulator using this command: `./ue14500.exe`
+3. Change to the directory where UE14500-EMU.C is saved, for example: `cd /c/Users/usagi/Downloads`
+4. Compile the source code using this command: `gcc -o ue14500-emu ue14500-emu.c -lpdcurses`
+5. Run the emulator using this command: `./ue14500-emu.exe`
 
 # Emulator Usage
 The first thing to do is to initialize the emulator with a random (or preset) value. This can be done by by using enter or the up arrow to initialize on, and space or the down arrow to initialize off.
